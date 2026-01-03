@@ -1,0 +1,15 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+ 
+}
+
+@import "tailwindcss";
+
+@theme{
+ --color-secondary-default: theme('colors.neutral.200');
+    --color-secondary-hover: theme('colors.neutral.300');
+    --color-secondary-border: theme('colors.neutral.400');
+    --color-secondary-text: theme('colors.neutral.500');
+    --color-secondary-dark: theme('colors.neutral.800');
+    --color-secondary-dark-hover: theme('colors.neutral.900');
+}
